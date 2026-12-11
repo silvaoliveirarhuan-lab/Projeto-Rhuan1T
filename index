@@ -3,11 +3,8 @@
 <head>
   <style>
       head{
-        back-ground-color:white;
-        color:black;
-        text-align: center;
-        max-widht: 800px;
-        margin: 0 auto;
+        <meta charset="UTF-8">
+        <meta name="viewport" content"=width=device-widht,initial-scale=1.0">
       }
     body{
       background-color: white;
@@ -25,6 +22,7 @@
 </head>
   <body>
     <main>
+
      <article>
      <img src="imagem-blog.png"
      alt="logotipo conceitual de tecnologia e edecaçao:uma livro aberto de onde emertge um cerebro digital brilhante, cercado por icones de WI-FI, circuitos e lãmpada
@@ -39,7 +37,8 @@
         <button>👍 <span>0</span></button>
     </div>
     </article>
-    </article
+
+    <article
     img src="imagem-dados.jpg"
     alt="ilustração do planeta terra cercado por elementos digitais, representando a conectividade global a tecnologia.">
     <div>
@@ -56,5 +55,73 @@
     </article>
 </artcle>   
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeqtsfRByZw-V9cF2cm8Te1hHfSpWhOiR4pZG1fHh8S9wnjgf5V0QXJWoC&s=10"
-alt=""ilustração de uma caixa de madeira com tampa e encaixe, representando armazenamento
-ou organização
+alt="ilustração de uma caixa de madeira com tampa e encaixe, representando armazenamento
+ou organização.">
+</div>
+<h2>Por que o bluetooth se chama assim?</h2>
+<P class="artigo-autor">por:Giuliana Cestari</P>
+
+
+<p>O nome é'uma homenagem ao rei viking harald
+    Blatand Gormsson,que unificou tribos da Escandinávia. Seu apelido era Harald"Bluetooh"porque seus
+    dentes eram tão podre que tinham uma coloração azul escura.</p>
+    <p class="artigo-fonte">Fonte:<a    href="">TechTudo</a>
+       </p>
+       <button>❤️<span>0</span></button>
+        <button>👍</span></button>
+    </div>
+</main>    
+<article> 
+    </article>
+
+
+</article>
+</artcle>   
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeqtsfRByZw-V9cF2cm8Te1hHfSpWhOiR4pZG1fHh8S9wnjgf5V0QXJWoC&s=10"
+alt="ilustração de uma caixa de madeira com tampa e encaixe, representando armazenamento
+ou organização.">
+</div>
+<h2>Por que o bluetooth se chama assim?</h2>
+<P class="artigo-autor">por:Giuliana Cestari</P>
+
+
+<p>O nome é'uma homenagem ao rei viking harald
+    Blatand Gormsson,que unificou tribos da Escandinávia. Seu apelido era Harald"Bluetooh"porque seus
+    dentes eram tão podre que tinham uma coloração azul escura.</p>
+    <p class="artigo-fonte">Fonte:<a    href="">TechTudo</a>
+       </p>
+       <button>❤️<span>0</span></button>
+        <button>👍</span></button>
+    </div>
+</main>    
+<article> 
+    </article>
+     <img src="imagem-blog.png"
+     alt="ilustrasção e uma cãmera em tripe aolado de uma cafeteira preparando café.">
+     <div>
+        <h2>A primeira webcam servia para vigiar café</h2>
+        <p class="artigo-autor">Por:Giuliana Cesari</p>
+        <p>Em 1991, pesquiadore da Universidade de Cambridge criaram a primeira webcam para não perderem tempo
+        indo até a cozinha e encontrando a cafeteira vazia.Eles monitoravam o nivel do café em tempo real 
+        nos seus monitores.</p>
+        <p class="artigo-autor">Fonte: <a href=
+      >button>❤️</span>0</span><button>
+        <button>👍<span>0</span></button>
+        </div>
+        
+        <article>
+        
+        </article>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeqtsfRByZw-V9cF2cm8Te1hHfSpWhOiR4pZG1fHh8S9wnjgf5V0QXJWoC&s=10"
+        alt=".">
+        <div>
+            <h2>O primeiro computador não foi a máquina de Turing?</h2>
+            <p class="artigo-autor">Por:Felipe Gilbrtoni</p>
+            <p> Apensar de Alan Turing ser conhecido como pai da computação, ele não criou o primeiro computador.
+            Enntre os primeiros computadores, um deles foi chamado Colossus projetador por Tommy Flowers durante a Segunda Guerra Mundial e também,praticamente na mesma é tambem, praticamente na mesma época, o ENIAC foi projetado por J. presper eckert e John Mauchly.
+        <br>E ai, qual vocé consideraria como o primeiro computador<br>
+    </p>
+    <p class="artigo-fonte">Fonte:<a href="https://www.google.com/search?q=educa%C3%A7ao+fisica+falando+sobre+voleibol&oq=educa&gs_lcrp=EgZjaHJvbWUqBggAEEUYOzIGCAAQRRg7MgYIARBFGDsyBggCEEUYOTIHCAMQABiABDIHCAQQABiABDIGCAUQRRg8MgYIBhBFGDwyBggHEEUYPNIBCDU2MjBqMGo0qAIAsAIB&sourceid=chrome&ie=UTF-8&safe=active&ssui=on#:~:text=O%20voleibol,a%20quadra%20advers%C3%A1ria"
+        >button</a>    
+        
+</div>
